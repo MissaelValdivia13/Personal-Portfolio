@@ -1,0 +1,239 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section id="about-me" class="py-5 my-5">
+    <div class="row align-items-center gy-4">
+        <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+            <h5 class="text-info fw-bold text-uppercase mb-2">Hello! My name is</h5>
+            <h1 class="display-3 fw-bold text-white mb-3">Missael Valdivia</h1>
+            <h2 class="h3 text-muted mb-4">Junior .NET Developer</h2>
+            <p class="lead text-secondary mb-4" style="max-width: 600px;">
+                Junior .NET Developer with hands-on experience building scalable web applications and microservices using C# and ASP.NET Core. Proven track record implementing Azure cloud solutions, RabbitMQ for event-driven messaging, and Elasticsearch. Focused on delivering high-quality, maintainable code using Clean Architecture, SOLID principles, and full-stack integrations.
+            </p>
+            <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                <a href="#contact" class="btn btn-info btn-lg px-4 fw-bold shadow-sm text-decoration-none">Get In Touch</a>
+                <a href="#projects" class="btn btn-outline-light btn-lg px-4 shadow-sm text-decoration-none">View Projects</a>
+            </div>
+        </div>
+        <div class="col-lg-5 order-1 order-lg-2 d-flex justify-content-center">
+            <div class="position-relative" style="width: 320px;">
+                <div class="rounded-circle border border-info border-4 overflow-hidden shadow-lg ratio ratio-1x1 bg-secondary">
+                    <img src="~/images/PerfilMissael.png" alt="Missael Valdivia" class="img-fluid object-fit-cover" style="object-position: center top;" />
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="py-5 border-top border-secondary">
+    <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold text-white mb-2">Technical Skills</h2>
+        <p class="text-muted">The languages, frameworks, and technologies I work with</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card bg-dark border-secondary border-opacity-50 h-100 shadow-sm link-light text-decoration-none">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-cpu-fill text-info fs-3 me-3"></i>
+                        <h4 class="card-title text-white mb-0 fw-bold">Backend & API</h4>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">C#</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">.NET</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">ASP.NET Core</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">REST APIs</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">Microservices</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">RabbitMQ</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">Elasticsearch</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">JWT Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card bg-dark border-secondary border-opacity-50 h-100 shadow-sm link-light text-decoration-none">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-cloud-arrow-up-fill text-info fs-3 me-3"></i>
+                        <h4 class="card-title text-white mb-0 fw-bold">Cloud & Databases</h4>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-info text-dark px-3 py-2 fw-bold">Azure</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">App Services</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">Azure Functions</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">Docker</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">SQL Server</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card bg-dark border-secondary border-opacity-50 h-100 shadow-sm link-light text-decoration-none">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-window-sidebar text-info fs-3 me-3"></i>
+                        <h4 class="card-title text-white mb-0 fw-bold">Frontend & Concepts</h4>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">Angular</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">React</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">JavaScript</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">Bootstrap</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">Clean Code</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">SOLID</span>
+                        <span class="badge bg-secondary text-light px-3 py-2 border border-secondary">English (B1+)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="experience" class="py-5 border-top border-secondary">
+    <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold text-white mb-2">Work Experience</h2>
+        <p class="text-muted">My professional path in commercial software development</p>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="mb-4 p-4 border-start border-info border-3 bg-dark bg-opacity-75 rounded shadow-sm position-relative">
+                <span class="badge bg-info text-dark fw-bold mb-2">July 2025 - December 2025</span>
+                <h4 class="text-white fw-bold">.NET Developer Intern</h4>
+                <h5 class="text-muted mb-3"><i class="bi bi-building me-2 text-info"></i>EPAM Systems</h5>
+                <ul class="text-secondary ps-3">
+                    <li class="mb-2">Developed scalable services using .NET and ASP.NET Core, implementing Design Patterns and SOLID for robust system architecture.</li>
+                    <li class="mb-2">Integrated RabbitMQ for asynchronous messaging and Elasticsearch to optimize high-performance data retrieval.</li>
+                    <li class="mb-2">Built secure REST APIs using JWT authentication, custom middleware, and fluent validation.</li>
+                    <li class="mb-2">Managed persistence with SQL Server and MongoDB, deploying solutions via Azure with a focus on environment stability.</li>
+                    <li class="mb-2">Connected backend services with Angular and React frontends to deliver seamless end-to-end web applications.</li>
+                </ul>
+            </div>
+
+            <div class="mb-4 p-4 border-start border-secondary border-3 bg-dark bg-opacity-75 rounded shadow-sm position-relative">
+                <span class="badge bg-secondary text-light mb-2">January 2025 - June 2025</span>
+                <h4 class="text-white fw-bold">Junior .NET Developer</h4>
+                <h5 class="text-muted mb-3"><i class="bi bi-building me-2 text-secondary"></i>Teteocan Technologies</h5>
+                <ul class="text-secondary ps-3">
+                    <li class="mb-2">Developed ASP.NET Core & C# applications to automate manual workflows, significantly increasing operational efficiency.</li>
+                    <li class="mb-2">Implemented and managed deployments on Azure, ensuring high availability and system scalability.</li>
+                    <li class="mb-2">Reduced technical debt by applying Clean Code and Layered Architecture, improving long-term maintainability.</li>
+                    <li class="mb-2">Designed optimized data access layers using SQL Server to enhance performance for critical business information.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="education-certifications" class="py-5 border-top border-secondary">
+    <div class="row g-4">
+        <div class="col-md-6">
+            <h3 class="text-white fw-bold mb-4"><i class="bi bi-mortarboard-fill text-info me-2"></i>Education</h3>
+            <div class="bg-dark p-4 rounded border border-secondary border-opacity-50 h-100 shadow-sm">
+                <h5 class="text-white fw-bold mb-1">Bachelor's Degree in Computer Engineering</h5>
+                <p class="text-info mb-2 fw-medium">Technological Institute of Ciudad Guzmán (ITCG)</p>
+                <p class="text-muted small mb-3"><i class="bi bi-calendar3 me-2"></i>August 2021 - December 2025</p>
+                <p class="text-secondary mb-0 lh-base">Focus on software development, information systems, and emerging technologies, completing advanced courses in systems analysis and R&D.</p>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <h3 class="text-white fw-bold mb-4"><i class="bi bi-patch-check-fill text-info me-2"></i>Certifications</h3>
+            <div class="bg-dark p-4 rounded border border-secondary border-opacity-50 h-100 shadow-sm">
+                <ul class="list-unstyled text-secondary mb-0">
+                    <li class="mb-3 d-flex align-items-start">
+                        <i class="bi bi-check-circle-fill text-info me-2 mt-1"></i>
+                        <div><strong class="text-white fw-semibold">Google Cloud Computing Foundations Certificate</strong> <span class="d-block text-muted small">Google (10/2025)</span></div>
+                    </li>
+                    <li class="mb-3 d-flex align-items-start">
+                        <i class="bi bi-check-circle-fill text-info me-2 mt-1"></i>
+                        <div><strong class="text-white fw-semibold">MongoDB C# Developer Path</strong> <span class="d-block text-muted small">MongoDB University (10/2025)</span></div>
+                    </li>
+                    <li class="mb-3 d-flex align-items-start">
+                        <i class="bi bi-check-circle-fill text-info me-2 mt-1"></i>
+                        <div><strong class="text-white fw-semibold">Advanced Web APIs with ASP.NET Core 8</strong> <span class="d-block text-muted small">LinkedIn Learning (09/2025)</span></div>
+                    </li>
+                    <li class="mb-0 d-flex align-items-start">
+                        <i class="bi bi-check-circle-fill text-info me-2 mt-1"></i>
+                        <div><strong class="text-white fw-semibold">Software Architecture: Patterns for Developers</strong> <span class="d-block text-muted small">LinkedIn Learning (08/2025)</span></div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="py-5 border-top border-secondary">
+    <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold text-white mb-2">Featured Projects</h2>
+        <p class="text-muted">Showcasing my backend expertise and architecture implementations</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card bg-dark border-secondary h-100 shadow-sm text-decoration-none">
+                <div class="card-body p-4 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h4 class="card-title text-info fw-bold mb-0">E-Commerce Microservices Engine</h4>
+                            <span class="badge bg-secondary text-light">In Progress</span>
+                        </div>
+                        <p class="text-secondary card-text lh-base">An enterprise-ready microservices architecture built using ASP.NET Core, applying asynchronous event-driven messaging via RabbitMQ, and containerized deployment with Docker.</p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="mb-3">
+                            <span class="badge bg-dark border border-secondary text-muted me-1">C#</span>
+                            <span class="badge bg-dark border border-secondary text-muted me-1">RabbitMQ</span>
+                            <span class="badge bg-dark border border-secondary text-muted me-1">Docker</span>
+                        </div>
+                        <a href="https://github.com/MissaelValdivia13" target="_blank" class="text-info text-opacity-75 text-opacity-100-hover text-decoration-none fw-bold transition-link"><i class="bi bi-github me-1"></i>View on GitHub &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card bg-dark border-secondary h-100 shadow-sm text-decoration-none">
+                <div class="card-body p-4 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h4 class="card-title text-info fw-bold mb-0">High-Performance Search API</h4>
+                            <span class="badge bg-info text-dark fw-bold">Completed</span>
+                        </div>
+                        <p class="text-secondary card-text lh-base">A RESTful service optimized for real-time massive data indexing and ultra-fast information retrieval using Elasticsearch, integrated strictly under SOLID principles.</p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="mb-3">
+                            <span class="badge bg-dark border border-secondary text-muted me-1">.NET Core</span>
+                            <span class="badge bg-dark border border-secondary text-muted me-1">Elasticsearch</span>
+                            <span class="badge bg-dark border border-secondary text-muted me-1">SQL Server</span>
+                        </div>
+                        <a href="https://github.com/MissaelValdivia13" target="_blank" class="text-info text-opacity-75 text-opacity-100-hover text-decoration-none fw-bold transition-link"><i class="bi bi-github me-1"></i>View on GitHub &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-5 my-5 border-top border-secondary">
+    <div class="bg-dark border border-secondary p-5 rounded text-center shadow-lg">
+        <h2 class="display-6 fw-bold text-white mb-3">Let's Build Something Great Together</h2>
+        <p class="text-muted mx-auto mb-4" style="max-width: 550px;">I am open to full-time remote opportunities or hybrid positions based in Guadalajara. Feel free to connect or drop a message!</p>
+
+        <div class="d-flex flex-wrap justify-content-center gap-4 text-secondary fs-5 mb-4">
+            <div class="text-light-hover"><i class="bi bi-envelope text-info me-2"></i>missael121303@gmail.com</div>
+            <div class="text-light-hover"><i class="bi bi-telephone text-info me-2"></i>+52 342-101-8072</div>
+            <div class="text-light-hover"><i class="bi bi-geo-alt text-info me-2"></i>Guadalajara, Mexico</div>
+        </div>
+
+        <div class="d-flex justify-content-center gap-3">
+            <a href="https://linkedin.com/in/missael-valdivia-de-la-cruz-685a31309" target="_blank" class="btn btn-outline-info px-4 text-decoration-none"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
+            <a href="https://github.com/MissaelValdivia13" target="_blank" class="btn btn-outline-light px-4 text-decoration-none"><i class="bi bi-github me-2"></i>GitHub</a>
+        </div>
+    </div>
+</section>
